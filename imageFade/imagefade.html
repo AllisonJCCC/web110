@@ -1,0 +1,85 @@
+<!--Allison Hanna blended images-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blended Images</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #222;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+        }
+
+        /* Image container */
+        .image-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 30px auto;
+            overflow: hidden;
+        }
+
+        /* Background landscape */
+        .mountains {
+            width: 100%;
+            display: block;
+        }
+
+        /* Foreground playing card */
+        .playing-card {
+            position: absolute;
+            width: 40%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+            /* Blend the images */
+            mix-blend-mode: multiply;
+            opacity: 0.80;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .playing-card {
+                width: 55%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Blended Images with CSS</h1>
+    </header>
+
+    <main>
+
+        <figure class="image-container">
+
+            <!-- Background image -->
+            <img
+                src="mountains.webp" alt="Mountain landscape at sunset"  class="mountains">
+
+            <!-- Foreground image -->
+            <img
+                src="playing%20card.webp"  alt="Ace of Spades"  class="playing-card">         
+        </figure>
+
+    </main>
+
+</body>
+</html>
