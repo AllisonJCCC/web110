@@ -1,0 +1,30 @@
+/* Grid Example */
+
+.container{
+    background-color: #f7f3f3;
+    border:3px solid grey;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #ddd;
+  background-color: rgb(131, 182, 197);
+  border-radius: 8px;
+}
+
+.span-two {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
